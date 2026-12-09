@@ -111,7 +111,7 @@ function(generate_wren_include _source)
         OUTPUT ${_output}
         COMMENT "Generating ${_output}"
         DEPENDS ${_source}
-        COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/util/wren_to_c_string.py ${_output} ${_source}
+        COMMAND py ${CMAKE_CURRENT_SOURCE_DIR}/util/wren_to_c_string.py ${_output} ${_source}
         VERBATIM
     )
 endfunction(generate_wren_include)
